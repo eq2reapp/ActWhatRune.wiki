@@ -1,6 +1,6 @@
 ## Usage
 
-Select a target in-game, and then type `/con` in your chat box. You should hear ACT announce some info about that mob.
+Select a target in-game, and then type `/con` in your chat box. You should hear ACT announce some info about that mob. If the mob is not yet spawned (eg. Mayong), then type `/rune Mayong` (or the mob name) and this should also announce info about the rune.
 
 If you hear "unknown rune", then the mob has not yet been setup in the [database](https://github.com/eq2reapp/ActWhatRune/blob/main/runes.txt). You can get in touch to let me know, or better yet open a Pull Request!
 
